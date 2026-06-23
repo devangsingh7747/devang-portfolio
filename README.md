@@ -1,16 +1,124 @@
-# React + Vite
+# Devang Singh Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive personal portfolio website built using React.js, Vite, Tailwind CSS, Framer Motion, and React Icons.
 
-Currently, two official plugins are available:
+## Live Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Portfolio showcasing my skills, projects, achievements, and contact information in a clean futuristic UI.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Modern responsive design
+* Smooth scrolling navigation
+* Interactive hero section
+* Animated skill cards
+* Project showcase section
+* About section with education details
+* Contact section with social links
+* Hover effects and glow animations
+* Mobile-friendly layout
+* Futuristic dark theme
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Frontend
+
+* React.js
+* Vite
+* Tailwind CSS
+* Framer Motion
+* React Icons
+
+### Tools
+
+* Git
+* GitHub
+* VS Code
+
+## Projects Featured
+
+### Banking Management System
+
+* Java
+* Swing
+* MySQL
+* JDBC
+
+### Expense Tracker Dashboard
+
+* React
+* Tailwind CSS
+* Recharts
+
+### AI Chatbot
+
+* Java
+* Spring Boot
+* React
+* MySQL
+
+## About Me
+
+Software Developer with strong foundations in:
+
+* Java
+* Spring Boot
+* React.js
+* MySQL
+* REST APIs
+* Data Structures & Algorithms
+
+### Education
+
+**B.Tech Computer Science & Engineering**
+Galgotias University (2022–2026)
+
+**Class 12 (CBSE)**
+S.J.S. Public School (2021)
+
+## Achievements
+
+* Solved 200+ LeetCode Problems
+* 10+ GitHub Repositories
+* 3+ Major Projects
+* 1 Research Paper
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/devangsingh7747/devang-portfolio.git
+```
+
+Navigate into the project:
+
+```bash
+cd devang-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run locally:
+
+```bash
+npm run dev
+```
+
+## Contact
+
+Email: [devangsingh621@gmail.com](mailto:devangsingh621@gmail.com)
+
+LinkedIn:
+https://www.linkedin.com/in/devangsingh2003/
+
+GitHub:
+https://github.com/devangsingh7747
+
+---
+
+Made with ❤️ by Devang Singh
