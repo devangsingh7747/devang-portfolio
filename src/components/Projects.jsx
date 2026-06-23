@@ -84,6 +84,9 @@ function Projects() {
                 border-cyan-500/20
                 rounded-3xl
                 overflow-hidden
+                flex
+                flex-col
+                h-full
                 hover:shadow-[0_0_40px_rgba(0,255,255,0.45)]
                 hover:scale-[1.03]
                 transition-all
@@ -96,7 +99,7 @@ function Projects() {
                 className="w-full h-52 object-cover"
                 />
 
-                <div className="p-6">
+                <div className="p-6 flex flex-col flex-1">
 
                 <h3 className="text-2xl font-bold mb-4">
                     {project.title}
@@ -124,42 +127,30 @@ function Projects() {
 
                 </div>
 
-                <p className="text-gray-400 mb-6">
+                <p className="text-gray-400 mb-6 flex-1">
                     {project.description}
                 </p>
 
-                <div className="flex gap-4">
+                <div className="mt-auto">
 
                     <a
-                    href={project.github}
-                    target="_blank"
-                    className="
-                        flex-1
-                        text-center
-                        py-2
-                        rounded-lg
-                        border
-                        border-cyan-500
-                        hover:bg-cyan-500/10
-                    "
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="
+                            block
+                            w-full
+                            text-center
+                            py-3
+                            rounded-lg
+                            border
+                            border-cyan-500
+                            hover:bg-cyan-500/10
+                            transition-all
+                            duration-300
+                        "
                     >
-                    GitHub
-                    </a>
-
-                    <a
-                    href={project.demo}
-                    target="_blank"
-                    className="
-                        flex-1
-                        text-center
-                        py-2
-                        rounded-lg
-                        bg-cyan-500
-                        text-black
-                        font-semibold
-                    "
-                    >
-                    Live Demo
+                        GitHub
                     </a>
 
                 </div>

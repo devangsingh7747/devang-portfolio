@@ -2,6 +2,8 @@
 
 A modern, responsive personal portfolio website built using React.js, Vite, Tailwind CSS, Framer Motion, and React Icons.
 
+🚀 Live Website: https://your-netlify-url.netlify.app
+
 ## Live Preview
 
 Portfolio showcasing my skills, projects, achievements, and contact information in a clean futuristic UI.
