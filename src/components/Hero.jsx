@@ -102,7 +102,7 @@ function Hero() {
                 </a>
 
                 <a
-                    href="/resume.pdf"
+                    href="/Resume_Devang.pdf"
                     download
                     className="
                         border
